@@ -1,0 +1,5 @@
+.DS_Store
+node_modules
+.vercel
+# originals: 70 MB, not needed by the site
+material/
